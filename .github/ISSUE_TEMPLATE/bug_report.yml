@@ -1,0 +1,67 @@
+name: Bug report
+description: Something in the SDKs, gateway, playground, or docs is broken
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please scrub any API keys, tokens, or personal
+        data from code and logs before submitting — and if this is a security
+        issue, stop here and use the private
+        [Security Advisory form](https://github.com/Kambah123/N-ATLAS-Kit/security/advisories/new)
+        instead of a public issue.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which part is broken?
+      options:
+        - JavaScript SDK (n-atlas)
+        - Python SDK (natlas)
+        - serve/ self-hosting gateway
+        - Playground
+        - Docs
+        - Templates / examples
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: Package version
+      description: For example `n-atlas@0.1.0` or `natlas==0.1.0`. For the gateway, the commit or release you deployed.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and runtime version
+      description: For example `Ubuntu 24.04, Node 22.3` or `macOS 14, Python 3.12`.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: The command or code you ran, and the error or wrong output you got.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: The smallest snippet that shows the problem. Mocks are fine; a live gateway is not required.
+      render: text
+  - type: checkboxes
+    id: scrubbed
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed API keys, tokens, and personal data from everything above
+          required: true
