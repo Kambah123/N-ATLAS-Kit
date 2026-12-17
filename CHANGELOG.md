@@ -39,6 +39,11 @@ together from this file.
 
 ### Added
 
+- Maintainer infrastructure: `SECURITY.md` (supported versions and private
+  Security Advisory reporting), issue forms for bug reports and feature
+  requests, a pull request template mirroring the CONTRIBUTING checklist,
+  and Dependabot updates for npm, pip (Python SDK and `serve/`), and GitHub
+  Actions.
 - Playground voice chat: the mic transcribes with the existing NCAIR1 speech
   models and sends the text to N-ATLaS. Assistant replies have play/stop, and
   an Auto toggle reads them aloud. Hausa, Yorùbá, and English use MMS-TTS.
